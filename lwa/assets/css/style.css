@@ -1,0 +1,268 @@
+:root {
+  --primary: #006A4E;
+  --secondary: #F42A41;
+  --accent: #FFD700;
+  --bg: #F9F9F9;
+  --text: #333333;
+  --muted: #6c757d;
+  --white: #ffffff;
+  --border: rgba(0, 0, 0, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
+}
+
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  z-index: 9999;
+  background: var(--primary);
+  color: var(--white);
+  padding: 0.75rem 1rem;
+}
+
+.navbar {
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 20px rgba(5, 5, 5, 0.219);
+  transition: all 0.3s ease;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .navbar-brand {
+  margin-right: 1.5rem;
+}
+
+.navbar .navbar-collapse {
+  flex-grow: 0;
+}
+
+.navbar .navbar-nav {
+  margin-left: auto;
+}
+
+.navbar.scrolled {
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+}
+
+.nav-link.active {
+  color: var(--secondary) !important;
+  font-weight: 700;
+}
+
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, rgba(0,0,0,0.7), rgba(0,0,0,0.3)), url('https://swadeshbangla24.com/wp-content/uploads/2025/02/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7.jpg') center/cover;
+  color: var(--white);
+}
+
+.hero h1,
+.section-title {
+  font-family: 'Merriweather', serif;
+}
+
+.section-title {
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.card {
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+.badge-primary {
+  background: var(--primary) !important;
+}
+
+.badge-secondary {
+  background: var(--secondary) !important;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: #00513d;
+  border-color: #00513d;
+}
+
+.btn-outline-primary {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #333;
+  border: none;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 1.5rem;
+  border-left: 3px solid var(--accent);
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -0.6rem;
+  top: 0.35rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--secondary);
+}
+
+.stat-box {
+  background: linear-gradient(135deg, rgba(0,106,78,0.12), rgba(244,42,65,0.08));
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.gallery-grid {
+  column-count: 3;
+  column-gap: 1.25rem;
+}
+
+.gallery-card {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+}
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.lightbox-overlay.show {
+  display: flex;
+}
+
+.lightbox-content {
+  max-width: 90vw;
+  max-height: 90vh;
+  position: relative;
+}
+
+.lightbox-content img {
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.footer {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.footer a {
+  color: #dbeafe;
+}
+
+.footer a:hover {
+  color: var(--accent);
+}
+
+.scroll-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  display: none;
+  z-index: 1000;
+}
+
+.audio-player,
+.video-player {
+  width: 100%;
+  border-radius: 0.75rem;
+}
+
+.faq-item .faq-answer {
+  display: none;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.25rem rgba(0,106,78,0.15);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
